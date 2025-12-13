@@ -2,7 +2,7 @@ return {
   'echasnovski/mini.nvim',
   version = '*',
   config = function()
-    local modules = { 'ai', 'surround', 'pairs', 'move', 'animate' }
+    local modules = { 'ai', 'surround', 'pairs', 'move' }
     for _, module in ipairs(modules) do
       require('mini.' .. module).setup()
     end
