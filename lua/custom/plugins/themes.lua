@@ -12,6 +12,7 @@ return {
       }
     end,
   },
+  { 'ellisonleao/gruvbox.nvim', priority = 1000, config = true, opts = ... },
   {
     'daltonmenezes/aura-theme',
     name = 'aura',
@@ -85,6 +86,7 @@ return {
           'elflord',
           'everforest',
           'evening',
+          'gruvbox',
           'habamax',
           'industry',
           'koehler',
